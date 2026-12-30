@@ -1,98 +1,34 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=900&color=7A7A7A&center=true&vCenter=true&width=500&lines=Balaji+Sangana;Offensive+Security+Researcher;Penetration+Tester" />
-</h1>
-<p align="center">
-  <strong>Web • API • Network Security</strong>
-</p>
+# Balaji Sangana
 
-<p align="center">
-  <a href="https://balaji-sangana.is-a.dev/">Website</a> •
-  <a href="mailto:balajisangana731@gmail.com">Email</a> •
-  <a href="https://www.linkedin.com/in/balaji-sangana">LinkedIn</a>
-</p>
+<img align="right" width="32%" src="https://raw.githubusercontent.com/balaji-sangana/balaji-sangana.github.io/main/assets/night.webp" alt="A researcher at a workstation overlooking a city at night">
 
----
+**Security Researcher · India**
 
-## 👋 About Me
+I investigate vulnerabilities in web and mobile apps, APIs, servers, and operating systems. I report findings privately and work with developers to verify fixes.
 
-I am an **Offensive Security Researcher & Penetration Tester** focused on identifying, exploiting, and responsibly disclosing real-world security vulnerabilities.
+[Portfolio](https://balaji-sangana.is-a.dev/) · [Résumé](https://balaji-sangana.is-a.dev/resume.html) · [LinkedIn](https://www.linkedin.com/in/balaji-sangana) · [Email](mailto:balajisangana731@gmail.com)
 
-- 🐞 **Verified Bug Bounty Hunter** (10+ valid reports)
-- ⚔️ Specialization in **Web, API & Network Attacks**
-- 🔍 Strong in **Reconnaissance, Exploitation & Automation**
+## Featured research
 
----
+**High severity** · [SQL injection at TTD](https://balaji-sangana.is-a.dev/research/ttd-sqli.html) · [Reflected XSS at PPAC](https://balaji-sangana.is-a.dev/research/ppac-reflected-xss.html) · [JWT revocation at CertPing](https://balaji-sangana.is-a.dev/research/certping-jwt.html)
 
-## 🔴 Offensive Security Skills
+- **CertPing** now revokes tokens immediately on logout. I found that its API previously accepted them after sign-out.
+- **[QwikBus](https://balaji-sangana.is-a.dev/research/qwikbus-account-security.html)** confirmed fixes for all three issues I reported with password reset links and one-time codes.
+- **[SaveTrip](https://balaji-sangana.is-a.dev/research/savetrip-payment-validation.html)** confirmed a payment validation issue I identified in its booking process.
+- **[NCIIPC](https://balaji-sangana.is-a.dev/projects.html#shield)** acknowledged my report on authentication and access control in a government portal.
 
-- Web Application Penetration Testing  
-- API Security Testing (REST / Auth / Logic Flaws)  
-- Network & Internal Pentesting  
-- Vulnerability Research & Exploit Development  
-- Reconnaissance & Attack Surface Mapping  
+[Browse all case studies →](https://balaji-sangana.is-a.dev/research.html)
 
----
+## Open-source contributions
 
-## 🧪 Skill Proficiency
+- **[rust-delharc · PR #19](https://github.com/royaltm/rust-delharc/pull/19)** — The maintainers merged my documentation on validating archive paths before writing files to disk.
+- **[Open-SAE-J1939 · PR #99](https://github.com/DanielMartensson/Open-SAE-J1939/pull/99)** — I proposed fixes for two memory safety issues in a CAN bus library.
+- **[NASA F Prime · Issue #6707](https://github.com/nasa/fprime/issues/6707)** — I reported a file transfer bug that could block later downloads in the ground data system.
 
-| Domain | Level |
-|------|------|
-| Web Pentesting | ██████████ 90% |
-| API Security | █████████▊ 88% |
-| Network Pentesting | █████████▌ 85% |
-| Vulnerability Research | █████████▋ 87% |
-| Recon & Enumeration | ██████████ 92% |
+## Projects
 
----
+**[SecureView](https://github.com/balaji-sangana/secureview-wicg)** is my Chromium prototype for hiding sensitive values in screenshots and screen shares while keeping them visible to the presenter. [Read the WICG proposal →](https://github.com/WICG/proposals/issues/326)
 
-## 💻 Programming & Scripting
+**[secverify](https://github.com/balaji-sangana/secverify)** helps teams retest security fixes in web apps and APIs and catch regressions in CI.
 
-- **Python** – automation, exploits, tooling  
-- **Bash** – recon & workflow scripting  
-- **JavaScript** – client-side security testing  
-- **PowerShell** – Windows & AD attacks  
-- **SQL** – injection & database exploitation  
-
----
-
-## 🖥️ Operating Systems
-
-- Linux (Kali, Parrot, Ubuntu)  
-- Windows & Active Directory Environments  
-
----
-
-## 🛠️ Security Tools
-
-**Daily Drivers**
-- Burp Suite
-- Nmap
-- Metasploit
-- Wireshark
-
-**Offensive Utilities**
-- OWASP ZAP
-- SQLmap
-- Hydra
-- Shodan
-- Git
-
----
-
-## 📌 Focus Areas (2025)
-
-- Advanced API exploitation  
-- Auth & Business Logic Flaws  
-- Internal Network Attacks  
-- Custom Recon & Automation Tools  
-
----
-
-## 📫 Contact
-
-- 🌐 https://balajisangana.pages.dev  
-- 📧 balajisangana731@gmail.com  
-- 💼 LinkedIn: <a href="https://www.linkedin.com/in/balaji-sangana">/in/balaji-sangana</a>
--
-
-> *“Break systems responsibly to make them stronger.”*
+**Toolkit** · Python, JavaScript, Bash, PowerShell, SQL, Burp Suite, Wireshark, Git
