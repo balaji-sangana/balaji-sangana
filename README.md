@@ -14,22 +14,19 @@
 
 I investigate vulnerabilities in web and mobile apps, APIs, servers, and operating systems. I report findings privately, work with maintainers on fixes, and publish case studies that explain what changed.
 
-## 🛡️ GitHub security advisory
+## 🛡️ GitHub security advisories
 
-<table>
-<tr><td>
+I reported four vulnerabilities across **silent**, **asar-rs**, and **RAR**. I also analyzed how **asar-rs** handles links in archives.
 
-**[RAR · Archive path traversal ↗](https://github.com/Roba1993/RAR/security/advisories/GHSA-rv4j-vgr7-jmgj)**
+| Project and finding | Severity and fix |
+| :-- | :-- |
+| [**silent** · Path traversal in the static file handler ↗](https://github.com/silent-rs/silent/security/advisories/GHSA-gfx2-6gm8-r22c)<br><sub>GHSA-gfx2-6gm8-r22c · CWE-22 · **Reporter**</sub> | 🔴&nbsp;**High**&nbsp; `CVSS 7.5`<br><sub>Fixed in **2.13.0**</sub> |
+| [**asar-rs** · Path traversal during archive reads and writes ↗](https://github.com/Absolucy/asar-rs/security/advisories/GHSA-8x24-vv43-ggqm)<br><sub>GHSA-8x24-vv43-ggqm · CWE-22 · **Reporter**</sub> | 🔴&nbsp;**High**&nbsp; `CVSS 7.1`<br><sub>Fixed in **0.3.1**</sub> |
+| [**asar-rs** · Archive links could point outside the destination ↗](https://github.com/Absolucy/asar-rs/security/advisories/GHSA-xwm9-9h77-4frg)<br><sub>GHSA-xwm9-9h77-4frg · CWE-59 · **Analyst**</sub> | 🟡&nbsp;**Medium**&nbsp; `CVSS 6.3`<br><sub>Fixed in **0.3.1**</sub> |
+| [**silent** · Windows path validation bypass in the static file handler ↗](https://github.com/silent-rs/silent/security/advisories/GHSA-pc5p-3x9h-22p8)<br><sub>GHSA-pc5p-3x9h-22p8 · CWE-22 · **Reporter**</sub> | 🟡&nbsp;**Medium**&nbsp; `CVSS 5.9`<br><sub>Fixed in **2.16.4**</sub> |
+| [**RAR** · Path traversal during RAR extraction ↗](https://github.com/Roba1993/RAR/security/advisories/GHSA-rv4j-vgr7-jmgj)<br><sub>GHSA-rv4j-vgr7-jmgj · CWE-22 · **Reporter**</sub> | 🟡&nbsp;**Medium**&nbsp; `CVSS 5.5`<br><sub>Fixed in **0.6.0**</sub> |
 
-🟡 **Medium** &nbsp; `CVSS 5.5` &nbsp; `CWE-22`<br>
-🟢 **Patched in 0.6.0**
-
-I found that `Roba1993/RAR` could extract files outside the selected folder. The advisory credits me as the reporter.
-
-[**GHSA-rv4j-vgr7-jmgj**](https://github.com/Roba1993/RAR/security/advisories/GHSA-rv4j-vgr7-jmgj) &nbsp;·&nbsp; <sub>Published 28 Dec 2026</sub>
-
-</td></tr>
-</table>
+[View all five advisories on my portfolio →](https://balaji-sangana.is-a.dev/research.html?topic=Advisories)
 
 ## 🧩 Open source
 
