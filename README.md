@@ -90,3 +90,16 @@ I submitted these three reports through NCIIPC’s responsible disclosure proces
 **[secverify](https://github.com/balaji-sangana/secverify)** · A tool for retesting security fixes in web apps and APIs and catching regressions in CI.
 
 `Python` `JavaScript` `Bash` `PowerShell` `SQL` `Burp Suite` `Wireshark` `Git`
+
+## 💖 Support My Security Research
+
+I'm an independent security researcher working to improve the security and reliability of open-source software. Your sponsorship helps me dedicate more time to:
+
+- Discovering and responsibly reporting software vulnerabilities.
+- Security research across compilers, databases, networking and embedded systems.
+- Building open-source security tools and fuzzing workflows.
+- Contributing security fixes, documentation and regression tests.
+
+If you find my work useful, consider supporting my research.
+
+[❤️ Sponsor me on GitHub](https://github.com/sponsors/balaji-sangana)
